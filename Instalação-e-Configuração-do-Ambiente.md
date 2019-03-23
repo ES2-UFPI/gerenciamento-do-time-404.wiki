@@ -156,7 +156,7 @@ Execute o projeto:
 $ python manage.py runserver
 ```
 O projeto estará rodando localmente em: http://127.0.0.1:8000/
-Em outra seção iremos mostrar como criar a API.
+. Em outra seção iremos mostrar como criar a API.
 
 ## Docker:
 ### Instalação:
@@ -246,7 +246,7 @@ $ sudo -i -u postgres
 ```
 Execute:
 ```
-$ sudo -i -u postgres
+$ psql
 ```
 Você vai ter algo assim:
 ```
