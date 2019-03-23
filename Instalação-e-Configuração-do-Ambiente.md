@@ -1,17 +1,258 @@
 # Instalação no Linux:
-
+> Os passos seguintes são para distribuições baseadas no Debian.
 ## Jekyll:
+### Instalação:
+Escolha um tema do *Jekyll* em [Jekyll Themes](http://jekyllthemes.org/). Faça download do tema escolhido.
+
+O *Jekyll* é escrito na linguagem *Ruby*, então vamos instalar o *Ruby*:
+```
+$ sudo apt install ruby-full
+```
+Precisamos do gerenciador de pacotes do *Ruby*, o *gem*:
+```
+$ sudo apt install rubygems
+```
+Por fim, vamos instalar o *Jekyll*:
+```
+$ gem install jekyll bundler
+```
+### Execução:
+Para executar o *Jekyll*, entre no diretório raiz do tema que você escolheu. E siga os seguintes passos:
+```
+$ cd <diretorio_do_tema>
+```
+Instale as dependências necessárias para o projeto com:
+```
+$ bundle install
+```
+Faça build do site com:
+```
+$ bundle exec jekyll serve
+```
+O projeto estará rodando localmente em: http://localhost:4000
 
 ## Django:
+### Instalação:
+Você vai precisar do *Python 3* para executar a última versão do *Django*. Provavelmente ele já está instalado no seu *Linux*. Verifique se está tudo okay:
+```
+$ python3 --version
+```
+Se não estiver instalado, instale com:
+```
+$ sudo apt install python3.6
+```
+É necessário antes de instalar o *Django* criar um ambiente virtual para isolar as versões dos projetos *Django* que você for codar. Para isso, usaremos a *virtualenv*.
+Para criar um ambiente virtual para nosso projeto, execute:
+```
+$ python3 -m venv <nome_da_env>
+```
+Para ativar a *virtualenv* criada, execute:
+```
+$ source <nome_da_env>/bin/activate
+```
+Vamos agora precisar do gerenciador de pacotes do *Python*, o *pip*:
+Você provavelmente tem ele já instalado. Se estiver instalado, faça atualização para garantir que esteja com a última versão:
+```
+$ python3 -m pip install --upgrade pip
+```
+Se não houver, execute:
+```
+$ sudo apt install python3-pip
+```
+Verifique se deu tudo certo:
+```
+$ pip3 --version
+```
+Por fim, instale o *Django*:
+```
+$ pip install Django
+```
+### Execução:
+Para executar o *Django*, siga os seguintes passos:
+Inicie o projeto:
+```
+$ django-admin startproject <nome_do_projeto>
+```
+Entre no diretório do projeto:
+```
+$ cd <nome_do_projeto>
+```
+Execute o projeto:
+```
+$ python manage.py runserver
+```
+O projeto estará rodando localmente em: http://127.0.0.1:8000/
 
 ## Django Rest Framework:
+### Instalação:
+Você vai precisar do *Python 3* para executar a última versão do *Django*. Provavelmente ele já está instalado no seu *Linux*. Verifique se está tudo okay:
+```
+$ python3 --version
+```
+Se não estiver instalado, instale com:
+```
+$ sudo apt install python3.6
+```
+É necessário antes de instalar o *Django* criar um ambiente virtual para isolar as versões dos projetos *Django* que você for codar. Para isso, usaremos a *virtualenv*.
+Para criar um ambiente virtual para nosso projeto, execute:
+```
+$ python3 -m venv <nome_da_env>
+```
+Para ativar a *virtualenv* criada, execute:
+```
+$ source <nome_da_env>/bin/activate
+```
+Vamos agora precisar do gerenciador de pacotes do *Python*, o *pip*:
+Você provavelmente tem ele já instalado. Se estiver instalado, faça atualização para garantir que esteja com a última versão:
+```
+$ python3 -m pip install --upgrade pip
+```
+Se não houver, execute:
+```
+$ sudo apt install python3-pip
+```
+Verifique se deu tudo certo:
+```
+$ pip3 --version
+```
+Por fim, instale o *Django* e também o *Django Rest Framework*:
+```
+$ pip install Django
+```
+```
+$ pip install djangorestframework
+```
+### Execução:
+Para executar o *Django Rest Framework*, siga os seguintes passos:
+Inicie o projeto:
+```
+$ django-admin startproject <nome_do_projeto>
+```
+Entre no diretório do projeto:
+```
+$ cd <nome_do_projeto>
+```
+Instale o aplicativo:
+```
+$ django-admin startapp <nome_do_aplicativo>
+```
+Rode o seguinte comando para fazer as migrações no banco de dados:
+```
+$ python manage.py migrate
+```
+Crie um superusuário:
+```
+$ python manage.py createsuperuser --email admin@example.com --username admin
+```
+Adicione o *Django Rest Framework* nas configurações do *Django*. Entre em <nome_do_projeto>/settings.py e insira-o:
+```
+INSTALLED_APPS = (
+    ...
+    'rest_framework',
+)
+```
+Execute o projeto:
+```
+$ python manage.py runserver
+```
+O projeto estará rodando localmente em: http://127.0.0.1:8000/
+Em outra seção iremos mostrar como criar a API.
 
 ## Docker:
+### Instalação:
+Atualize as suas dependências do sistema:
+```
+$ sudo apt update
+```
+Instale alguns pacotes pré-requisitos que permitem usar pacotes em *HTTPS*:
+```
+$ sudo apt-get install \
+    apt-transport-https \
+    ca-certificates \
+    curl \
+    gnupg-agent \
+    software-properties-common
+```
+Adicione a chave *GPG* do repositório oficial do *Docker* ao seu sistema:
+```
+$ curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -
+```
+Adicione o repositório do *Docker* ao *APT* sources:
+```
+$ sudo add-apt-repository \
+   "deb [arch=amd64] https://download.docker.com/linux/ubuntu \
+   $(lsb_release -cs) \
+   stable"
+```
+Atualize novamente o pacote de dependências do seu *Linux*:
+```
+$ sudo apt update
+```
+Instale agora o *Docker*:
+```
+$ sudo apt-get install docker-ce docker-ce-cli containerd.io
+```
+### Execução:
+Para testar, execute:
+```
+$ sudo docker run hello-world
+```
+Você pode verificar que a imagem foi criada com:
+```
+$ sudo docker images
+```
 
 ## Axios:
+### Instalação:
+Instale o último pacote no *Linux*:
+```
+$ sudo apt-get install curl python-software-properties
+```
+```
+$ curl -sL https://deb.nodesource.com/setup_11.x | sudo -E bash -
+```
+Instale o *Node.js*:
+```
+$ sudo apt-get install nodejs
+```
+Verifique o *Node.js* e o *npm*:
+```
+$ node -v
+```
+```
+$ npm -v
+```
+Instale o *axios*:
+```
+$ npm install axios
+```
+
+Você verá a execução na sessão de Requisições ao Servidor.
 
 ## PostgreSQL:
-
+### Instalação:
+Atualize o pacote de dependências do seu *Linux*:
+```
+$ sudo apt update
+```
+Instale o *PostgreSQL*:
+```
+$ sudo apt install postgresql postgresql-contrib
+```
+### Execução:
+Para rodar o *PostgreSQL* no terminal, execute:
+```
+$ sudo -i -u postgres
+```
+Execute:
+```
+$ sudo -i -u postgres
+```
+Você vai ter algo assim:
+```
+postgres=# 
+```
+A partir deste ponto você pode executar consultas SQL. Para sair digite: \q.
 
 # Instalação no Windows:
 
