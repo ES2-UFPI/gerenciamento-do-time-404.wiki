@@ -1,1 +1,1 @@
-Welcome to the gerenciamento-do-time-404 wiki!
+Boas vindas ao tutorial do Team 404!
