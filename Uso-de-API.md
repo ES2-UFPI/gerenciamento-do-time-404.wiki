@@ -52,6 +52,7 @@ Agora vamos criar um novo módulo chamado ***serializers.py*** em ***tutorial/ev
             model = Event
             fields = ('url', 'title', 'staff', 'event_date', 'created_date', 'description')
     
+
     class UserSerializer(serializers.HyperlinkedModelSerializer):
         class Meta:
             model = User
@@ -77,6 +78,7 @@ Vamos criar agora as views para que possamos manipular o objeto. Em ***tutorial/
         queryset = Event.objects.all()
         serializer_class = EventSerializer
     
+
     class UserViewSet(viewsets.ModelViewSet):
         queryset = User.objects.all()
         serializer_class = UserSerializer
