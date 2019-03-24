@@ -1,6 +1,7 @@
 # Google Maps API:
 
-# Django Rest Framework: Como constrói a API:
+# Django Rest Framework:
+## Construindo a API:
 
 ## Instalação:
 Veja na seção de [Instalação e Configuração do Ambiente](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o-do-Ambiente#django-rest-framework).
