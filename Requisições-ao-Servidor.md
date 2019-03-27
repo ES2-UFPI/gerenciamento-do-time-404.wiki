@@ -56,5 +56,7 @@ $ node <nome_do_arquivo.js> "user_name"
 ```
 Caso o usuário informado exista o programa vai mostrar o nome, a localização e a bio do usuário. Caso contrário ele vai mostrar todo o conteúdo recebido dentro de `response`.
 
+No [Repositório do Axios](https://github.com/axios/axios) é possível ver o uso dos outros métodos.
+
 
 > Written with [StackEdit](https://stackedit.io/).
