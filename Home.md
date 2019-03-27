@@ -1,4 +1,4 @@
-## Boas vindas ao Tutorial do Team 404!
+## Boas vindas ao Projeto do Team 404!
 
 ### Team:
 * Ana Paula Mendes
