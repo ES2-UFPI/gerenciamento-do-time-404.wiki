@@ -30,24 +30,25 @@ Crie uma pasta para abrigar a aplicação e dentro dessa pasta execute o comando
 ```
 Agora, crie o arquivo que vai conter o programa e use o seguinte exemplo:
 ```js
-const  axios  =  require('axios');
+const axios = require('axios');
 // Pegar o nome de usuário passado como parâmetro
-const  args  =  process.argv;
-const  user  =  args[2]
-// Fazer uma requisição para a API do git passando o usuario dado como argumento
-axios.get('https://api.github.com/users/'  +  user)
-	.then(function (response) {
-		// sucesso
-		console.log("Nome: "  +  response.data.name);
-		console.log("Localização: "  +  response.data.location);
-		console.log("Biografia: "  +  response.data.bio);
-	})
-	.catch(function (error) {
-		// em caso de erro
-		console.log(error);
-	})
-		.then(function () {
-		// sempre executado
+const args = process.argv;
+const user = args[2]
+
+// Fazer uma requisição do tipo para a API do git passando o usuario dado como argumento
+axios.get('https://api.github.com/users/' + user)
+    .then(function (response) {
+    // sucesso
+    console.log("Nome: " + response.data.name);
+    console.log("Localização: " + response.data.location);
+    console.log("Biografia: " + response.data.bio);
+    })
+    .catch(function (error) {
+    // em caso de erro
+    console.log(error);
+    })
+    .then(function () {
+    // sempre executado
 });
 ```
 Para executar o programa use o seguinte comando:
