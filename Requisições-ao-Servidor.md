@@ -18,7 +18,7 @@ Geralmente as aplicações apenas utilizam os métodos GET, POST, PUT e DELETE.
 # Axios:
 Axios é um cliente HTTP, que funciona tanto no browser quanto em node.js. A biblioteca é basicamente uma API que sabe interagir tanto com [`XMLHttpRequest`](https://developer.mozilla.org/pt-BR/docs/Web/API/XMLHTTPRequest) quanto com a interface `http` do [node](https://nodejs.org/en/about/). Isso significa que o mesmo código utilizado para fazer requisições Ajax no browser também funciona no servidor.
 
-### instalação:
+### Instalação:
 Os passos para a instalação podem ser vistos na [página de instalação](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Instala%C3%A7%C3%A3o-e-Configura%C3%A7%C3%A3o-do-Ambiente#axios).
 ### Exemplo:
 Vamos criar uma aplicação simples que captura dados da API do GitHub.
@@ -58,6 +58,3 @@ $ node <nome_do_arquivo.js> "user_name"
 Caso o usuário informado exista o programa vai mostrar o nome, a localização e a bio do usuário. Caso contrário ele vai mostrar todo o conteúdo recebido dentro de `response`.
 
 No [Repositório do Axios](https://github.com/axios/axios) é possível ver o uso dos outros métodos.
-
-
-> Written with [StackEdit](https://stackedit.io/).
