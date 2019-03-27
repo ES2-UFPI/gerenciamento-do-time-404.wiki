@@ -227,7 +227,7 @@ Instale o *axios*:
 $ npm install axios
 ```
 
-Você verá a execução na sessão de [Requisições ao Servidor](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Requisições-ao-Servido).
+Você verá a execução na sessão de [Requisições ao Servidor](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Requisições-ao-Servidor).
 
 ## PostgreSQL:
 ### Instalação:
