@@ -11,3 +11,6 @@
 
 ### Padrão de Arquitetura
 MVC - Model-View-Controller
+
+### Tabela de Grooming
+[Link](https://docs.google.com/spreadsheets/d/1JH4y-qhbAmb_h6aQYgoyT4zCFmyk2_Tt--co8ujYlIA/edit?usp=sharing)
