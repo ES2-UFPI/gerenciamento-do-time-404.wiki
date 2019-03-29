@@ -146,7 +146,7 @@ Depois de concluir todas as etapas você já poderá utilizar a sua chave.
 
 Nessa parte do tutorial você já deve ter uma noção de como funciona a API do Google Maps.
 
-Com a sua chave de API em mãos, você mesmo pode tentar executar os código do tutorial, basta copia-los em um editor de texto, colocar a sua chave e salvar com um nome que termine com **.html** , como por exemplo **meu_mapa.html**.
+Com a chave de API em mãos, você mesmo pode tentar executar os código do tutorial, basta copia-los em um editor de texto, colocar a sua chave e salvar com um nome que termine com **.html** , como por exemplo **meu_mapa.html**.
 
 Feito isto, basta abrir o arquivo com seu browser para visualizar o mapa.
 
