@@ -154,7 +154,7 @@ Disponibilizaremos também uma ferramenta web para edição dos códigos [aqui](
 
 Obrigado por chegar até aqui! Sinta-se livre para edita os códigos desse tutorial como quiser.
 
-Para mais informações sobre o Maps JavaScript API você pode consultar toda a referencia [aqui](https://developers.google.com/maps/documentation/javascript/reference/?hl=pt).
+Para mais informações sobre o Maps JavaScript API você pode consultar toda a referência [aqui](https://developers.google.com/maps/documentation/javascript/reference/?hl=pt).
 
 =)
 
