@@ -92,7 +92,7 @@ Aqui iremos mostrar como carregar a API dentro da página web, e como escrever s
 	
 **Entendendo o código...**	
 
-Note que o código acima não cotem mais o CSS que dava cor cinza ao `div`. Isso não será mais necessário pois `div` agora conterá um mapa.
+Note que o código acima não contém mais o CSS que dava cor cinza ao `div`. Isso não será mais necessário pois `div` agora conterá um mapa.
 
 No código abaixo o `script` carrega a API da URL especificada, no caso, a chave da API.
 
