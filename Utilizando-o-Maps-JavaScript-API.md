@@ -19,7 +19,7 @@ Observe o código de uma página HTML básica.
 	    </style>
 	  </head>
 	  <body>
-	    <h3>My Demonstração de Mapa</h3>
+	    <h3>Demonstração de Mapa</h3>
 	    <!--O elemento div para o mapa -->
 	    <div id="map"></div>
 	  </body>
