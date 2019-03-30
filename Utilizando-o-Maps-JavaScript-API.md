@@ -40,7 +40,7 @@ O código abaixo cria uma página HTML que consiste em um cabeçalho e um corpo.
 
 Você pode adicionar um título sobre o mapa usando o código abaixo.
 
-    <h3>My Demonstração de Mapa</h3>
+    <h3>Demonstração de Mapa</h3>
 Neste estágio do tutorial, o `div` aparece apenas como um bloco em cinza, porque não adicionamos um mapa ainda. O código abaixo descreve o CSS que estabelece o tamanho e a cor do `div`.
 
     <style>
