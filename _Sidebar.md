@@ -2,4 +2,3 @@
 * [Persistência de Dados](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Persist%C3%AAncia-de-Dados)
 * [Uso de API](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Uso-de-API)
 * [Requisições ao Servidor](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Requisi%C3%A7%C3%B5es-ao-Servidor)
-* [Utilizando a API JavaScript do Google Maps](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Utilizando-o-Maps-JavaScript-API)
