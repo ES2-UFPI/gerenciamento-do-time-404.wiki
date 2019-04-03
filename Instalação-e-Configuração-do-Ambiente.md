@@ -258,7 +258,7 @@ A partir deste ponto você pode executar consultas SQL. Para sair digite: \q.
 
 ## Jekyll:
 
-###Instalação:
+### Instalação:
 
 A maneira mais fácil de instalar o Jekkyl no Windows é utilizando o RubyInstaller.
  1. Baixe e instale a versão adequada do Ruby+Devkit no [RubyInstaller](https://rubyinstaller.org/downloads/). Use as opções padrões de instalação.
