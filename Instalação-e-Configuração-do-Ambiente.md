@@ -273,7 +273,7 @@ Para testar você pode executar os seguintes comandos:
     cd my-awesome-site
     bundle exec jekyll serve
 
-Abra o seu browser e digite `http://localhost:4000`. Você poderá visualizar a pagina web padrão do Jekyll.
+Abra o seu browser e digite `http://localhost:4000`. Você deverá visualizar a pagina web padrão do Jekyll.
 
 ## Django:
 
