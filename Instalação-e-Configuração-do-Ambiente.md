@@ -262,11 +262,12 @@ A partir deste ponto você pode executar consultas SQL. Para sair digite: \q.
 
 A maneira mais fácil de instalar o Jekkyl no Windows é utilizando o RubyInstaller.
  1. Baixe e instale a versão adequada do Ruby+Devkit no [RubyInstaller](https://rubyinstaller.org/downloads/). Use as opções padrões de instalação.
- 2. No ultimo estágio de instalação marque a opção que menciona o `ridk install` e finalize Uma janela do prompt de comando abrirá, basta pressionar ENTER para prosseguir.
+ 2. No ultimo estágio de instalação marque a opção que menciona o `ridk install` e finalize. Uma janela do prompt de comando abrirá, basta pressionar ENTER para prosseguir.
  3. Finalizado o passo anterior, abra uma nova janela do prompt de comando e digite: `gem install jekyll bundler` e aguarde o término da instalação.
- 4. Agora para checar se tudo foi instalado corretamente digite: `jekyll -v` para ver a versão instalada.
+ 4. Agora, para checar se tudo foi instalado corretamente, digite: `jekyll -v` para ver a versão instalada.
 
-Pronto, agora você já pode utilizar o Jekyll no Windows!
+Se tudo ocorreu bem, você já pode utilizar o Jekyll no Windows!
+
 Para testar você pode executar os seguintes comandos:
 
     jekyll new my-awesome-site
