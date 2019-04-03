@@ -268,7 +268,7 @@ A maneira mais fácil de instalar o Jekkyl no Windows é utilizando o RubyInstal
 
 Se tudo ocorreu bem, você já pode utilizar o Jekyll no Windows!
 
-Para testar você pode executar os seguintes comandos:
+Para testar você pode executar os seguintes comandos no prompt:
 
     jekyll new my-awesome-site
     cd my-awesome-site
