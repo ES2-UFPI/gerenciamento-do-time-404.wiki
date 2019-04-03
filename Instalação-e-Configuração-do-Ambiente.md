@@ -259,6 +259,7 @@ A partir deste ponto você pode executar consultas SQL. Para sair digite: \q.
 ## Jekyll:
 
  **Instalação:**
+
 A maneira mais fácil de instalar o Jekkyl no Windows é utilizando o RubyInstaller.
  1. Baixe e instale a versão adequada do Ruby+Devkit no [RubyInstaller](https://rubyinstaller.org/downloads/). Use as opções padrões de instalação.
  2. No ultimo estágio de instalação marque a opção que menciona o `ridk install` e finalize Uma janela do prompt de comando abrirá, basta pressionar ENTER para prosseguir.
@@ -271,6 +272,7 @@ Para testar você pode executar os seguintes comandos:
     jekyll new my-awesome-site
     cd my-awesome-site
     bundle exec jekyll serve
+
 Abra o seu browser e digite `http://localhost:4000`. Você poderá visualizar a pagina web padrão do Jekyll.
 
 ## Django:
