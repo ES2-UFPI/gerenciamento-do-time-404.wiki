@@ -278,6 +278,47 @@ Abra o seu browser e digite `http://localhost:4000`. Você deverá visualizar a 
 
 ## Django:
 
+### Instalação
+
+**Instalando  *python***
+
+Para instalar o Django no Windows você precisa primeiro ter o Python instalado. Para verificar se você já o possui, abra o prompt de comando e digite: `python --version`, se você conseguiu visualizar a versão do Python instalado na sua máquina significa que tudo está ok. Caso contrário, você precisará baixa a ultima versão desta [página](https://www.python.org/downloads/). Execute o instalador ,certifique-se que a caixa para Adicionar o Python a variável `PATH` está marcada ,e então prossiga com a instalação clicando em `Instal Now`.
+
+Finalizado a instalação execute novamente o comando `python --version` no prompt para verificar se a versão baixada é a mesma da instalada.
+
+**Instalando *virtualenv* e *virtualenvwrapper***
+
+Estas ferramentas fornecerão uma ambiente dedicado para cada projeto em Django criado. Isso irá economizar tempo no futuro quando você estiver pronto para implementar seu projeto.
+
+Aqui iremos utilizar o gerenciador de pacotes do python, *pip*. No prompt de comando, digite: 
+
+`pip install virtualenvwrapper-win`
+
+Então crie um ambiente para o seu projeto:
+
+    mkvirtualenv meu-projeto
+
+O ambiente virtual será criado automaticamente e você poderá ver "(meu-projeto)" próximo a linha de comando do prompt. Se você iniciar uma nova janela do prompt de comando sera necessário ativar o ambiente virtual novamente utilizando o seguinte comando:
+
+    workon meu-projeto
+
+Para sair do ambiente basta entra com o comando `deactivate`.
+
+**Instalando *django***
+
+Django pode ser instalado facilmente utilizando o *pip* e o ambiente virtual.
+
+Na linha de comando, certifique-se que o ambiente virtual esta ativo, e execute o seguinte comando:
+
+    pip install django
+
+Isto ira baixar e instalar a ultima versão do Django lançada.
+
+Depois da instalação ser finalizada, você pode verificar a versão instalada executando o comando `django-admin  --version`no prompt.
+
+Se conseguiu visualizar a versão corretamente, a instalação foi concluída com sucesso!
+
+
 ## Django Rest Framework:
 
 ## Docker:
