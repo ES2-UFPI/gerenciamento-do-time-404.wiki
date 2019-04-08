@@ -280,7 +280,6 @@ Abra o seu browser e digite `http://localhost:4000`. Você deverá visualizar a 
 
 ### Instalação:
 
-
 **Instalando  *python***
 
 Para instalar o Django no Windows você precisa primeiro ter o Python instalado. Para verificar se você já o possui, abra o prompt de comando e digite: `python --version`, se você conseguiu visualizar a versão do Python instalado na sua máquina significa que tudo está ok. Caso contrário, você precisará baixa a ultima versão desta [página](https://www.python.org/downloads/). Execute o instalador ,certifique-se que a caixa para adicionar o Python à variável `PATH` está marcada ,e então prossiga com a instalação clicando em `Instal Now`.
@@ -303,7 +302,6 @@ O ambiente virtual será criado automaticamente e você poderá ver "(meu-projet
 
     workon meu-projeto
 
-
 Para sair do ambiente basta entra com o comando `deactivate`.
 
 **Instalando *django***
@@ -321,6 +319,54 @@ Depois da instalação ser finalizada, você pode verificar a versão instalada 
 Se conseguiu visualizar a versão corretamente, a instalação foi concluída com sucesso!
 
 ## Django Rest Framework:
+
+### Instalação
+
+Para instalar o Django Rest Framewokr você vai precisar do Python e Django instalados. Então assumiremos que você já fez isso
+
+**1** - Antes de tudo você precisará criar um ambiente virtual, utilize o comando:
+
+    mkvirtualenv tutorial
+
+Você poderá visualizar o indicador do ambiente no inicio da linha do prompt de comando.
+
+Por padrão, o diretório onde se encontram os ambientes ficam em:
+
+    C:\Users\"usuario"\Envs
+Onde "usuario" é a sua pasta de usuário do Windows.
+
+**2** - Entre no diretório acima e procure pela pasta do ambiente virtual que você acabou de criar, eles terão o mesmo nome. Copie o caminho para o diretório. No prompt de comando utilize o comando `cd` junto com o caminho copiado para abrir a pasta.
+
+**3** - Execute o comando `pip install django` para instalar o Django no ambiente virtual. Em seguida execute o comando `pip install djangorestframework`.
+
+Se chegou até aqui sem nenhum problema, o Django Rest Framework foi instalado com sucesso!
+
+Para testar, vamos criar um novo projeto!
+Execute os comando:
+```
+django-admin startproject tutorial .
+cd tutorial
+```
+Em seguida execute o seguinte comando para criar a aplicação e voltar a pasta anterior:
+```
+django-admin startapp quickstart
+cd ..
+```
+Execute o comando `python manage.py migrate` para sincronizar o database do projeto pela primeira vez.
+
+Em seguida será necessário criar um usuário e uma senha.(Não utilizaremos isso agora).
+```
+python manage.py createsuperuser --email admin@example.com --username admin
+```
+Digite uma senha e confirme para prosseguir.
+
+Entre na pasta do ambiente virtual criado, copiado anteriormente, em depois entre na pasta do projeto.
+
+Edite o código de  `settings.py` adicionando a linha `'rest_framework,'` a variável `INSTALLED_APPS`.
+
+Pronto. Agora execute o comando `python manage.py runserver` para rodar o teste da API.
+
+Abra seu browser e digite `http://127.0.0.1:8000`. Você devera ver a página padrão da ferramenta.
 
 ## Docker:
 
