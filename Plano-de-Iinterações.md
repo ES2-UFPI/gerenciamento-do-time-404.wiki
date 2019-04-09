@@ -28,8 +28,8 @@ Papel | Nome | Github |
 ## História Planejada
 Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
 :---------: | :----: | :----------:  | :---------------------: | :-------------: | :-------: |
-1ª Iteração |[#15](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017576)  | 1           | 4 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) | <ul><li>[ ] - </li></ul>|
-1ª Iteração  | [#8](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017099)  | 8           | 10 dias                |  [Ana](http://github.com/anapaulamendes  )| <ul><li>[ ] - </li></ul>|
-1ª Iteração  | [#10](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017234)  | 4           | 7 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>[ ] - </li></ul> |
-1ª Iteração  | [#7](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017050)| 11          | 15 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>[ ] - </li></ul> |
+1ª Iteração |[#15](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017576)  | 8           | 4 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) | <ul><li>[ ] - </li></ul>|
+1ª Iteração  | [#8](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017099)  | 5           | 10 dias                |  [Ana](http://github.com/anapaulamendes  )| <ul><li>[ ] - </li></ul>|
+1ª Iteração  | [#10](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017234)  | 13           | 7 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>[ ] - </li></ul> |
+1ª Iteração  | [#7](https://github.com/ES2-UFPI/gerenciamento-do-time-404/projects/1#card-20017050)| 8          | 15 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>[ ] - </li></ul> |
 
