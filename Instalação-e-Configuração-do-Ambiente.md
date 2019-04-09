@@ -370,6 +370,39 @@ Abra seu browser e digite `http://127.0.0.1:8000`. Você devera ver a página pa
 
 ## Docker:
 
+### Instalacao
+
+Para começar a utilizar o Docker no Windows você precisará baixar o Docker Tollbox para Windows nesta [pagina](https://docs.docker.com/toolbox/overview/) (Talvez será necessário criar uma conta).
+
+Siga as instruções: 
+1. Baixe o arquivo e depois o execute. Mantenha as opções padrões do instalador e prossiga.
+
+2. Finalizada a instalação, você precisará executar o Docker Quickstart Terminal que foi instalado pelo toolbox.
+Nesse passo poderá ser requisitado a confirmação do usuário.
+
+3. Caso tenha chegado até aqui sem nenhuma problema, o Docker foi instalado com sucesso!
+
+Para testar se tudo foi instalado corretamente, abra um terminal e digite:
+
+    docker --version
+Você deverá visualizar a versão do Docker instalada na sua máquina.
+
+Para testar se a instalação está funcionando vamos executar uma imagem do Docker, o "hello-world". Basta digitar:
+
+    docker run hello-world
+
+Você deverá visualizar uma mensagem semelhante a esta:
+
+    Unable to find image 'hello-world:latest' locally
+    latest: Pulling from library/hello-world
+    ca4f61b1923c: Pull complete
+    Digest: sha256:ca0eeb6fb05351dfc8759c20733c91def84cb8007aa89a5bf606bc8b315b9fc7
+    Status: Downloaded newer image for hello-world:latest
+    
+    Hello from Docker!
+    This message shows that your installation appears to be working correctly.
+    ...
+
 ## Axios:
 
 ## PostgreSQL:
