@@ -419,3 +419,40 @@ Agora, basta digita o comando:
 Se tudo ocorreu bem, o Axios foi instalado com sucesso!
 
 ## PostgreSQL:
+
+### Instalacao
+
+Para instalar o PostgreSQL você precisa baixa-lo nesta página.[página](https://www.enterprisedb.com/downloads/postgres-postgresql-downloads). Selecione a ultima versão adequada para sua máquina.
+
+Agora, basta executar o instalador. Você precisará definir uma senha, e uma porta de conexão para o database. Utilize as demais configurações padrões da instalação para prosseguir.
+
+Não será necessário executar o Stack Builder na finalização da instalação.
+
+Você precisará adicionar o diretório do comandos executáveis a variável de ambiente `PATH`. Abra o prompt de comando e digite o comando:
+
+    setx PATH "%PATH%;C:\Program Files\PostgreSQL\11\bin"
+
+Reinicie o prompt para as configurações terem efeito.
+Agora você já pode criar um database. Para isso, basta digitar o comando no prompt.
+
+    createdb -h localhost -U postgres mydb
+Será necessário digitar a senha que você definiu na instalação.
+
+Para ativar o database recém criado, utilize o comando abaixo:
+
+    psql -h localhost -U postgres mydb
+    
+Agora, digite o comando abaixo para visualizar a versão.
+
+    mydb=> SELECT version();
+
+Você deverá ver algo semelhante a isto:
+
+                              version
+    ------------------------------------------------------------
+     PostgreSQL 11.2, compiled by Visual C++ build 1914, 64-bit
+    (1 registro)
+    ...
+Se tudo ocorreu bem, o PostgreSQL já poderá ser utilizado.
+
+digite `\q` para sair do database.
