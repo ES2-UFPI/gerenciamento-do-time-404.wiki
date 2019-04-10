@@ -14,3 +14,6 @@ MVC - Model-View-Controller
 
 ### Tabela de Grooming
 [Link](https://docs.google.com/spreadsheets/d/1JH4y-qhbAmb_h6aQYgoyT4zCFmyk2_Tt--co8ujYlIA/edit?usp=sharing)
+
+### Plano de Iterações
+[Link](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Plano-de-Itera%C3%A7%C3%B5es)
