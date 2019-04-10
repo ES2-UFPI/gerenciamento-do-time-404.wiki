@@ -405,4 +405,17 @@ Você deverá visualizar uma mensagem semelhante a esta:
 
 ## Axios:
 
+### Instalacao
+
+Para instalar o Axios você precisara instalar o node.js antes. Você pode encontrar a página para download [aqui](https://nodejs.org/en/).Baixe e execute o instalador com as opções padrão selecionadas.
+
+Em seguida iremos utilizar o npm para instalar o Axios. Para isso, temos que atualizar a versão no npm, com o seguinte comando:
+
+    npm install npm -g
+
+Agora, basta digita o comando:
+
+     npm install axios
+Se tudo ocorreu bem, o Axios foi instalado com sucesso!
+
 ## PostgreSQL:
