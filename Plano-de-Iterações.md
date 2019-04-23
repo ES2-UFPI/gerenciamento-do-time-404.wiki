@@ -35,7 +35,7 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 1ª Iteração  | [#14](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/14)| 13          | 8 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
 1ª Iteração  | [#13](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/13)| 8          | 6 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) | &#x2714; |
 1ª Iteração  | [#12](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/12)| 5          | 4 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) | &#x2714; |
-1ª Iteração  | [#9](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/9)| 21	          | 12 dias                | [Ana Paula](http://github.com/anapaulamendes  ) | <ul><li>[ ] - </li></ul> |
+1ª Iteração  | [#9](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/9)| 21	          | 12 dias                | [Ana Paula](http://github.com/anapaulamendes  ) | &#x2714; |
 1ª Iteração  | [#6](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/6)| 13          | 8 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>[ ] - </li></ul> |
 1ª Iteração  | [#11](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/11)| 21	          | 12 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
 
