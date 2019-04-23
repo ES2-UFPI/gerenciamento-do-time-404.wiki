@@ -1,7 +1,7 @@
 ## Histórico de revisões deste documento
 Data    | Versão | Descrição |  Autor    |
 :--------: | :----------: | :-------------------------------:| :-----------: |
-09/04/2019 | 1.0.0          |  Definição da 1ª iteração |  Ana Paula |
+09/04/2019 | v0.1.0          |  Definição da 1ª iteração |  Ana Paula |
 
 
 # 1ª Iteração
