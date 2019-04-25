@@ -1,7 +1,9 @@
 ## Histórico de revisões deste documento
 Data    | Versão | Descrição |  Autor    |
 :--------: | :----------: | :-------------------------------:| :-----------: |
-09/04/2019 | v0.1.0          |  Definição da 1ª iteração |  Ana Paula |
+09/04/2019 | 0.1          |  Definição da 1ª iteração |  Ana Paula |
+24/04/2019 | 0.2          |  Sprint Review and Restropective |  Felipe Barros |
+24/04/2019 | 0.3          |  2ª Iteração |  Felipe Barros |
 
 
 # 1ª Iteração
@@ -20,7 +22,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 Papel | Nome | Github |
 | :------------: | :-------------: | :--------------: |
-|Desenvolvedor e Avaliador  | Ana Paula  | @anapaulamendes  |
+|Desenvolvedora e Avaliadora  | Ana Paula  | @anapaulamendes  |
 |Desenvolvedor e Avaliador  | Adailton Palhano  | @adailtonasp |
 |Desenvolvedor e Avaliador  | Felipe Barros  | @felipebarroscaminha |
 |Desenvolvedor e Avaliador  | Gabriel Araújo  | @gabriel-arauj |
@@ -47,7 +49,7 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
  - Criar os models de notícias, eventos e formulários
  - Criar a imagem inicial do Docker
  - Criar a base da API
- - Estabelecer a convexão da API com o site
+ - Estabelecer a conexão da API com o site
 ### O que foi realizado
  - Todas as tarefas foram concluídas, porém não implica que os casos de uso referentes a essas tarefas foram concluídos. Devido ao processo contínuo de adaptação alguns casos de uso devem ser revisitados, criando novas tarefas relacionadas a eles.
 
@@ -56,11 +58,14 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 
  - Conhecimento sobre as ferramentas utilizadas. Nem todos os integrantes estavam a par das tecnologias e ferramentas utilizadas, desse modo existiu um período de adaptação e muito estudo antes do desenvolvimento em si.
  - Gerenciamento de tempo da equipe.
- - integração entre os 3 repositórios. Devido a necessidade de 3 repositórios foi preciso fazer algumas adaptações no fluxo de gerenciamento.
+ - Integração entre os 3 repositórios. Devido a necessidade de 3 repositórios foi necessário fazer algumas adaptações no fluxo de gerenciamento.
 
  ### Ações
  
- - Criar reuniões curtas e diárias para debater quais o problemas que surgiram, podendo ser feitas a distancia por celular.
+ - Criar reuniões curtas e diárias para debater quais o problemas que surgiram, podendo ser feitas online.
+ - Estipular prazos para as atividades com um intervalo de sobra para a revisão de código e correção do mesmo.
+ - Melhoria na comunicação da equipe sobre suas atividades.
+ - O integrante que estiver com dificuldades deve solicitar ajuda ou troca de atividade.
 
 
 # 2ª Iteração
@@ -79,7 +84,7 @@ Cada integrante do projeto terá a função de desenvolver e avaliar os códigos
 
 Papel | Nome | Github |
 | :------------: | :-------------: | :--------------: |
-|Desenvolvedor e Avaliador  | Ana Paula  | @anapaulamendes  |
+|Desenvolvedora e Avaliadora  | Ana Paula  | @anapaulamendes  |
 |Desenvolvedor e Avaliador  | Adailton Palhano  | @adailtonasp |
 |Desenvolvedor e Avaliador  | Felipe Barros  | @felipebarroscaminha |
 |Desenvolvedor e Avaliador  | Gabriel Araújo  | @gabriel-arauj |
@@ -96,6 +101,9 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 2ª Iteração | Implementar modelo de Usuários | 5           | 2 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
 2ª Iteração | Finalizar o script do site | 3           | 1 dia                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>- [x] </li></ul> |
 2ª Iteração | Melhorar interface do Portal | 8           | 6 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
-2ª Iteração | Implementar as views do Site | 5           | 3 dias                | [Adailton Palhano](http://github.com/adailtonasp) e [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
-2ª Iteração | Implementar as views do Portal | 5           | 4 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) e [Adailton Palhano](http://github.com/adailtonasp)| <ul><li>- [ ] </li></ul> |
+2ª Iteração | Implementar as views do Site | 5           | 3 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
+2ª Iteração | Implementar as views do Portal | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
+2ª Iteração | Refatoração de Código do Site | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
+2ª Iteração | Refatoração de Código do Portal | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
+2ª Iteração | Refatoração de Código da API | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
 2ª Iteração | Incrementar a imagem do Docker | 21           | 14 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [ ] </li></ul> |
