@@ -101,7 +101,7 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 2ª Iteração | Implementar modelo de Usuários | 5           | 2 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
 2ª Iteração | Finalizar o script do site | 3           | 1 dia                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>- [x] </li></ul> |
 2ª Iteração | Melhorar interface do Portal | 8           | 6 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
-2ª Iteração | Implementar as views do Site | 5           | 3 dias                | [Ana Paula](http://github.com/anapaulamendes) e [Adailton Palhano](http://github.com/adailtonasp)| <ul><li>- [ ] </li></ul> |
+2ª Iteração | Disponibilizar o formulário e melhoria do Site | 5           | 3 dias                | [Ana Paula](http://github.com/anapaulamendes) e [Adailton Palhano](http://github.com/adailtonasp)| <ul><li>- [ ] </li></ul> |
 2ª Iteração | Implementar as views do Portal | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes) e [Adailton Palhano](http://github.com/adailtonasp)| <ul><li>- [ ] </li></ul> |
 2ª Iteração | Refatoração de Código do Site | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
 2ª Iteração | Refatoração de Código do Portal | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
