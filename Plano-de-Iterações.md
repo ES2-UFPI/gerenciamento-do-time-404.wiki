@@ -97,4 +97,4 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 2ª Iteração | Melhorar interface do Portal | 8           | 6 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
 2ª Iteração | Implementar as views do Site | 5           | 3 dias                | [Adailton Palhano](http://github.com/adailtonasp) e [Ana Paula](http://github.com/anapaulamendes)| &#x2714; |
 2ª Iteração | Implementar as views do Portal | 5           | 4 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) e [Adailton Palhano](http://github.com/adailtonasp)| &#x2714; |
-2ª Iteração | Incrementar a imagem do Docker | 21           | 14 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [ ] item2</li></ul> |
+2ª Iteração | Incrementar a imagem do Docker | 21           | 14 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [ ] </li></ul> |
