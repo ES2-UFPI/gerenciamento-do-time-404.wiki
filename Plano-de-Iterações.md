@@ -48,7 +48,6 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
  - Criar a imagem inicial do Docker
  - Criar a base da API
  - Estabelecer a convexão da API com o site
- - 
 ### O que foi realizado
  - Todas as tarefas foram concluídas
 
