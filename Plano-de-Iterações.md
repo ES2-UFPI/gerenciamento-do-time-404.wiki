@@ -39,3 +39,26 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 1ª Iteração  | [#6](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/6)| 13          | 8 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj) | &#x2714; |
 1ª Iteração  | [#11](https://github.com/ES2-UFPI/gerenciamento-do-time-404/issues/11)| 21	          | 12 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
 
+## Sprint Review
+### O que foi planejado:
+
+ - Criar o template inicial do site e do portal
+ - Estabelecer os campos do formulários necessários para realizar um cadastro
+ - Criar os models de notícias, eventos e formulários
+ - Criar a imagem inicial do Docker
+ - Criar a base da API
+ - Estabelecer a convexão da API com o site
+ - 
+### O que foi realizado
+ - Todas as tarefas foram concluídas
+
+## Sprint Restropective
+### Problemas
+
+ - Conhecimento sobre as ferramentas utilizadas
+ - Gerenciamento de tempo da equipe
+ - Comunicação
+ ### Ações
+ 
+ - Criar reuniões curtas e diárias para debater o que foi feito por cada um e quais o problemas que surgiram
+
