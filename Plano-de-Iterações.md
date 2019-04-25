@@ -86,15 +86,15 @@ Papel | Nome | Github |
 ## História Planejada
 Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
 :---------: | :----: | :----------:  | :---------------------: | :-------------: | :-------: |
-2ª Iteração | Implementar submissão de Feedback | 3           | 2 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj)  | &#x2714;
-2ª Iteração | Implementar modelo de Laboratório | 5           | 2 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) | &#x2714; |
-2ª Iteração | Implementar modelo de Sala | 3           | 2 dias                | [Felipe Barros](http://github.com/) | &#x2714; |
-2ª Iteração | Implementar reserva de Sala | 3           | 2 dias                | [Felipe Barros](http://github.com/) | &#x2714; |
-2ª Iteração | Implementar reserva de Laboratório | 5           | 2 dias                | [Felipe Barros](http://github.com/) | &#x2714; |
-2ª Iteração | Integrar a API do Google Maps ao Portal | 8           | 4 dias                | [Adailton Palhano](http://github.com/adailtonasp) | &#x2714; |
-2ª Iteração | Implementar modelo de Usuários | 5           | 2 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
-2ª Iteração | Finalizar o script do site | 3           | 1 dia                | [Gabriel Araújo](http://github.com/gabriel-arauj) | &#x2714; |
-2ª Iteração | Melhorar interface do Portal | 8           | 6 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
-2ª Iteração | Implementar as views do Site | 5           | 3 dias                | [Adailton Palhano](http://github.com/adailtonasp) e [Ana Paula](http://github.com/anapaulamendes)| &#x2714; |
+2ª Iteração | Implementar submissão de Feedback | 3           | 2 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj)  |  <ul><li>- [ ] </li></ul> 
+2ª Iteração | Implementar modelo de Laboratório | 5           | 2 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Implementar modelo de Sala | 3           | 2 dias                | [Felipe Barros](http://github.com/) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Implementar reserva de Sala | 3           | 2 dias                | [Felipe Barros](http://github.com/) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Implementar reserva de Laboratório | 5           | 2 dias                | [Felipe Barros](http://github.com/) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Integrar a API do Google Maps ao Portal | 8           | 4 dias                | [Adailton Palhano](http://github.com/adailtonasp) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Implementar modelo de Usuários | 5           | 2 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Finalizar o script do site | 3           | 1 dia                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Melhorar interface do Portal | 8           | 6 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
+2ª Iteração | Implementar as views do Site | 5           | 3 dias                | [Adailton Palhano](http://github.com/adailtonasp) e [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
 2ª Iteração | Implementar as views do Portal | 5           | 4 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) e [Adailton Palhano](http://github.com/adailtonasp)| &#9744; |
 2ª Iteração | Incrementar a imagem do Docker | 21           | 14 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [ ] </li></ul> |
