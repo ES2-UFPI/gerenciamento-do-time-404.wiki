@@ -56,7 +56,7 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 
  - Conhecimento sobre as ferramentas utilizadas
  - Gerenciamento de tempo da equipe
- - Comunicação
+
  ### Ações
  
  - Criar reuniões curtas e diárias para debater o que foi feito por cada um e quais o problemas que surgiram
