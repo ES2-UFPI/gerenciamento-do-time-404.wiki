@@ -61,3 +61,40 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
  
  - Criar reuniões curtas e diárias para debater o que foi feito por cada um e quais o problemas que surgiram
 
+
+# 2ª Iteração
+
+## Informações básicas
+Descrição           | Valor      |
+:-------------------: | :----------: |
+Número da iteração  | 2          |
+Data de início      | 25/04/2019 |
+Data de término      | 09/04/2019 |
+Duração            | 15 dias    |
+Pontos planejados   | 74         |
+
+## Papéis
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo. 
+
+Papel | Nome | Github |
+| :------------: | :-------------: | :--------------: |
+|Desenvolvedor e Avaliador  | Ana Paula  | @anapaulamendes  |
+|Desenvolvedor e Avaliador  | Adailton Palhano  | @adailtonasp |
+|Desenvolvedor e Avaliador  | Felipe Barros  | @felipebarroscaminha |
+|Desenvolvedor e Avaliador  | Gabriel Araújo  | @gabriel-arauj |
+
+## História Planejada
+Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
+:---------: | :----: | :----------:  | :---------------------: | :-------------: | :-------: |
+2ª Iteração | Implementar submissão de Feedback | 3           | 2 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj)  | &#x2714;
+2ª Iteração | Implementar modelo de Laboratório | 5           | 2 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) | &#x2714; |
+2ª Iteração | Implementar modelo de Sala | 3           | 2 dias                | [Felipe Barros](http://github.com/) | &#x2714; |
+2ª Iteração | Implementar reserva de Sala | 3           | 2 dias                | [Felipe Barros](http://github.com/) | &#x2714; |
+2ª Iteração | Implementar reserva de Laboratório | 5           | 2 dias                | [Felipe Barros](http://github.com/) | &#x2714; |
+2ª Iteração | Integrar a API do Google Maps ao Portal | 8           | 4 dias                | [Adailton Palhano](http://github.com/adailtonasp) | &#x2714; |
+2ª Iteração | Implementar modelo de Usuários | 5           | 2 dias                | [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
+2ª Iteração | Finalizar o script do site | 3           | 1 dia                | [Gabriel Araújo](http://github.com/gabriel-arauj) | &#x2714; |
+2ª Iteração | Melhorar interface do Portal | 8           | 6 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | &#x2714; |
+2ª Iteração | Implementar as views do Site | 5           | 3 dias                | [Adailton Palhano](http://github.com/adailtonasp) e [Ana Paula](http://github.com/anapaulamendes)| &#x2714; |
+2ª Iteração | Implementar as views do Portal | 5           | 4 dias                | [Felipe Barros](http://github.com/felipebarroscaminha) e [Adailton Palhano](http://github.com/adailtonasp)| &#x2714; |
+2ª Iteração | Incrementar a imagem do Docker | 21           | 14 dias                | [Ana Paula](http://github.com/anapaulamendes) | &#x2714; |
