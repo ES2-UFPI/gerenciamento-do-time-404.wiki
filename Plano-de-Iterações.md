@@ -49,17 +49,18 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
  - Criar a base da API
  - Estabelecer a convexão da API com o site
 ### O que foi realizado
- - Todas as tarefas foram concluídas
+ - Todas as tarefas foram concluídas, porém não implica que os casos de uso referentes a essas tarefas foram concluídos. Devido ao processo contínuo de adaptação alguns casos de uso devem ser revisitados, criando novas tarefas relacionadas a eles.
 
 ## Sprint Restropective
 ### Problemas
 
- - Conhecimento sobre as ferramentas utilizadas
- - Gerenciamento de tempo da equipe
+ - Conhecimento sobre as ferramentas utilizadas. Nem todos os integrantes estavam a par das tecnologias e ferramentas utilizadas, desse modo existiu um período de adaptação e muito estudo antes do desenvolvimento em si.
+ - Gerenciamento de tempo da equipe.
+ - integração entre os 3 repositórios. Devido a necessidade de 3 repositórios foi preciso fazer algumas adaptações no fluxo de gerenciamento.
 
  ### Ações
  
- - Criar reuniões curtas e diárias para debater o que foi feito por cada um e quais o problemas que surgiram
+ - Criar reuniões curtas e diárias para debater quais o problemas que surgiram, podendo ser feitas a distancia por celular.
 
 
 # 2ª Iteração
