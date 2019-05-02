@@ -106,5 +106,5 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 2ª Iteração | [#10](https://github.com/ES2-UFPI/404-api/issues/10) (404-api) | 3           | 2 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj)| <ul><li>- [x] </li></ul> |
 2ª Iteração | [#9](https://github.com/ES2-UFPI/404-site/issues/9) (404-site) | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [x] </li></ul> |
 2ª Iteração | [#22](https://github.com/ES2-UFPI/404-portal/issues/22) (404-portal) | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
-2ª Iteração | [#8](https://github.com/ES2-UFPI/404-api/issues/8) (404-api) | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [x] </li></ul> |
+2ª Iteração | [#8](https://github.com/ES2-UFPI/404-api/issues/8) (404-api) | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [ ] </li></ul> |
 2ª Iteração | [#9](https://github.com/ES2-UFPI/404-api/issues/9) (404-api)  | 21           | 14 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [ ] </li></ul> |
