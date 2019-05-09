@@ -1,10 +1,10 @@
 ## Histórico de revisões deste documento
 Data    | Versão | Descrição |  Autor    |
 :--------: | :----------: | :-------------------------------:| :-----------: |
-09/04/2019 | 0.1          |  Definição da 1ª iteração |  Ana Paula |
+09/04/2019 | 0.1          |  Planejamento da 1ª iteração |  Ana Paula |
 24/04/2019 | 0.2          |  Sprint Review and Restropective |  Felipe Barros |
-24/04/2019 | 0.3          |  2ª Iteração |  Felipe Barros |
-
+24/04/2019 | 0.3          |  Planejamento da 2ª Iteração |  Felipe Barros |
+09/05/2019 | 0.4          |  Sprint Review and Restropective |  Felipe Barros |
 
 # 1ª Iteração
 
