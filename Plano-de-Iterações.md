@@ -108,3 +108,27 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 2ª Iteração | [#22](https://github.com/ES2-UFPI/404-portal/issues/22) (404-portal) | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [x] </li></ul> |
 2ª Iteração | [#8](https://github.com/ES2-UFPI/404-api/issues/8) (404-api) | 5           | 4 dias                | [Ana Paula](http://github.com/anapaulamendes)| <ul><li>- [x] </li></ul> |
 2ª Iteração | [#9](https://github.com/ES2-UFPI/404-api/issues/9) (404-api)  | 21           | 14 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [x] </li></ul> |
+
+## Sprint Review
+### O que foi planejado:
+
+ - Melhorar interface do Portal
+ - Corrigir bug da API
+ - Criar as aplicações de Laboratórios, Salas, Reservas, Usuários e Localização das Salas e Laboratórios
+ - Incrementar a imagem do Docker
+
+### O que foi realizado
+ - Todas as tarefas foram concluídas, com exceção da implementação da Localização das Salas e Laboratórios.
+
+## Sprint Restropective
+### Problemas
+
+ - Estimativa subestimada de tempo de algumas atividades. Algumas foram planejadas para poucos dias, mas necessitaram de mais tempo do que o planejado.
+ - Falta do senso de urgência da equipe, para entregar as atividades com tempo para avaliá-las corretamente.
+ - Falta de conhecimento sobre a API do Google Maps.
+
+ ### Ações
+ 
+ - A comunicação da equipe será somente via Slack, durante todos os dias de desenvolvimento.
+ - Estipular melhor os prazos com base nas experiências passadas.
+ - O integrante que estiver com dificuldades deve solicitar ajuda e sempre buscar, primeiro, estudar a documentação da ferramente utilizada.
