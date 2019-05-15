@@ -157,7 +157,7 @@ Papel | Nome | Github |
 ## História Planejada
 Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
 :---------: | :----: | :----------:  | :---------------------: | :-------------: | :-------: |
-3ª Iteração |[#35](https://github.com/ES2-UFPI/404-portal/issues/35) (404-portal)  | 5           | 4 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj)  |  <ul><li>- [ ] </li></ul> 
+3ª Iteração |[#35](https://github.com/ES2-UFPI/404-portal/issues/35) (404-portal)  | 5           | 4 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj)  |  <ul><li>- [x] </li></ul> 
 3ª Iteração | [#33](https://github.com/ES2-UFPI/404-portal/issues/33) (404-portal) | 21           | 14 dias                | [Felipe Barros](http://github.com/) e [Gabriel Araújo](http://github.com/gabriel-arauj)| <ul><li>- [ ] </li></ul> |
 3ª Iteração | [#19](https://github.com/ES2-UFPI/404-portal/issues/19) (404-portal) | 21           | 12 dias                | [Adailton Palhano](http://github.com/adailtonasp) | <ul><li>- [ ] </li></ul> |
 3ª Iteração | [#34](https://github.com/ES2-UFPI/404-portal/issues/34) (404-portal) | 13           | 10 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
