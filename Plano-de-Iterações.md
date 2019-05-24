@@ -142,7 +142,7 @@ Número da iteração  | 3          |
 Data de início      | 14/05/2019 |
 Data de término      | 28/04/2019 |
 Duração            | 15 dias    |
-Pontos planejados   | 93         |
+Pontos planejados   | 92         |
 
 ## Papéis
 Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo. 
@@ -162,8 +162,8 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 3ª Iteração | [#19](https://github.com/ES2-UFPI/404-portal/issues/19) (404-portal) | 13           | 8 dias                | [Adailton Palhano](http://github.com/adailtonasp) | <ul><li>- [ ] </li></ul> |
 3ª Iteração | [#40](https://github.com/ES2-UFPI/404-portal/issues/40) (404-portal) | 3           | 3 dias                | [Adailton Palhano](http://github.com/adailtonasp) | <ul><li>- [ ] </li></ul> |
 3ª Iteração | [#18](https://github.com/ES2-UFPI/404-site/issues/18) (404-site) | 5           | 4 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>- [ ] </li></ul> |
-3ª Iteração | [#43](https://github.com/ES2-UFPI/404-portal/issues/43) (404-portal) | 2           | 2 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
-3ª Iteração | [#34](https://github.com/ES2-UFPI/404-portal/issues/34) (404-portal) | 2           | 2 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
+3ª Iteração | [#43](https://github.com/ES2-UFPI/404-portal/issues/43) (404-portal) | 1           | 1 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
+3ª Iteração | [#34](https://github.com/ES2-UFPI/404-portal/issues/34) (404-portal) | 1           | 1 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
 3ª Iteração | [#37](https://github.com/ES2-UFPI/404-portal/issues/37) (404-portal) | 2           | 2 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
 3ª Iteração | [#38](https://github.com/ES2-UFPI/404-portal/issues/38) (404-portal) | 5           | 4 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
 3ª Iteração | [#39](https://github.com/ES2-UFPI/404-portal/issues/39) (404-portal) | 3           | 3 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj), [Ana Paula](http://github.com/anapaulamendes), [Felipe Barros](http://github.com/felipebarroscaminha) e [Adaílton Palhano](http://github.com/adailtonasp ) | <ul><li>- [ ] </li></ul> |
