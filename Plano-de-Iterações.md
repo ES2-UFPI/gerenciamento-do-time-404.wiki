@@ -172,3 +172,53 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 3ª Iteração | [#17](https://github.com/ES2-UFPI/404-api/issues/17) (404-api)  | 13           | 6 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [x] </li></ul> |
 3ª Iteração | [#15](https://github.com/ES2-UFPI/404-api/issues/15) (404-api)  | 3           | 3 dias                | [Gabriel Araújo](http://github.com/gabriel-arauj) | <ul><li>- [x] </li></ul> |
 3ª Iteração | [#43](https://github.com/ES2-UFPI/404-api/issues/43) (404-portal)  | 2          | 2 dias                | [Ana Paula](http://github.com/anapaulamendes) | <ul><li>- [x] </li></ul> |
+
+## Sprint Review
+### O que foi planejado:
+
+ - Integração do Google Maps e mapeamento das salas
+ - Implementação a integração continua utilizando o Travis CI
+ - Criação dos arquivos de configuração de instância do Docker
+ - Criação da instância do Docker
+ - Implementação da autenticação do usuário de acordo com a hierarquia 
+ - Melhorar os templates das páginas do portal
+
+### O que foi realizado
+
+ - Todas as tarefas planejadas foram concluídas
+
+## Sprint Restropective
+
+### Problemas
+
+ - Descrever Problemas
+
+ ### Ações
+ 
+ - Descrever Ações
+ 
+# 4ª Iteração
+
+## Informações básicas
+Descrição           | Valor      |
+:-------------------: | :----------: |
+Número da iteração  | 4         |
+Data de início      | 04/06/2019 |
+Data de término      | 18/04/2019 |
+Duração            | 15 dias    |
+Pontos planejados   | -         |
+
+## Papéis
+Cada integrante do projeto terá a função de desenvolver e avaliar os códigos feitos (Done). No entanto, um integrante não pode revisar o código implementado por ele mesmo. 
+
+Papel | Nome | Github |
+| :------------: | :-------------: | :--------------: |
+|Desenvolvedora e Avaliadora  | Ana Paula  | @anapaulamendes  |
+|Desenvolvedor e Avaliador  | Adailton Palhano  | @adailtonasp |
+|Desenvolvedor e Avaliador  | Felipe Barros  | @felipebarroscaminha |
+|Desenvolvedor e Avaliador  | Gabriel Araújo  | @gabriel-arauj |
+
+## História Planejada
+Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
+:---------: | :----: | :----------:  | :---------------------: | :-------------: | :-------: |
+4ª Iteração |[#-]() (repo here)  | -          | -                | [dev]()  |  <ul><li>- [x] </li></ul> 
