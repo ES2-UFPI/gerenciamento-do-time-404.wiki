@@ -191,11 +191,11 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 
 ### Problemas
 
- - Descrever Problemas
+ - O principal problema apontado foi a sobrecarga de atividades atribuída aos desenvolvedores, esta se deu devido a dinâmica das aulas no qual coincidiu provas e vários outros trabalhos de outras disciplinas. Apesar disso as atividades foram concluídas de forma responsável, sem fazer de qualquer jeito.  
 
  ### Ações
  
- - Descrever Ações
+ - É difícil prever a dinâmica, entretanto diminuir a quantidade de tarefas pode evitar a sobrecarga nos desenvolvedores.
  
 # 4ª Iteração
 
