@@ -3,3 +3,4 @@
 * [Uso de API](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Uso-de-API)
 * [Requisições ao Servidor](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Requisi%C3%A7%C3%B5es-ao-Servidor)
 * [Plano de Iterações](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Plano-de-Itera%C3%A7%C3%B5es)
+*[Ferramenta de teste](https://github.com/ES2-UFPI/gerenciamento-do-time-404/wiki/Ferramenta-de-testes)
