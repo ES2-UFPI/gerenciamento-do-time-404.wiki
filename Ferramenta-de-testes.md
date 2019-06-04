@@ -1,3 +1,4 @@
+
 # pyteste
 
 O pytest será a framework que iremos utilizar para realizar os testes nós códigos do projeto. 
@@ -17,11 +18,11 @@ Você devera visualizar algo como isto:
 ### Criando um teste
 Vamos fazer um teste exemplo. Primeiro, criamos um método que recebe 2 parâmetros e retornar o produto. Em seguida, criamos o método de teste da multiplicação.
 
-    def func(x):
-        return x + 1
+    def mult(x,y):
+        return x *y
     
     def test_answer():
-        assert func(3) == 5
+        assert mult(3,5) == 14
 Salve o arquivo e no prompt digite:
 
     pytest "caminho_para_arquivo/nome_do_arquivo"
@@ -82,3 +83,66 @@ No prompt de comndo digite `pytest -q test_class.py` você deverá visualizar al
 O primeiro teste é executado com sucesso, pois a string "this" possui o carácter "h". Já o segundo falha pois não há um atributo chamado "check" na classe String em python.
 
 No caso, você precisa importar as classes que você desejar testar passando-os como parâmetro para os métodos de teste.
+
+# django - unittest
+O Django disponibiliza uma framework baseada na biblioteca unittest padrão do Python. Essa framework adiciona métodos de API e ferramentas que ajudam no teste de ambientes web e no comportamento especifico do Django.
+
+Para escrever um teste será necessário derivas umas das classes bases de teste e então escrever os métodos que realizam o teste para saber se as funcionalidades implementadas funcionam como esperado. Os testes usam o método `asserts`, semelhantes ao descrito no tópico anterior. Quando um teste inicia a sua execução, a estrutura executa os métodos de testes escolhidos em sua classes derivadas. Os métodos de testes são executados de forma independente, com configuração comum ou com comportamento "tear-down" definido na classe, como no exemplo abaixo:
+```
+class YourTestClass(TestCase):
+    def setUp(self):
+        # configura o testes antes de cada método ser executado.
+        pass
+
+    def tearDown(self):
+        # ordena a execução após cada metodo de teste.
+        pass
+
+    def test_something_that_will_pass(self):
+        self.assertFalse(False)
+
+    def test_something_that_will_fail(self):
+        self.assertTrue(False)
+```
+A classe base mais utilizada para execução dos testes é a `django.test.TestCase`. Ela cria um Database a parte antes de executar qualquer teste e roda cada método de teste é uma transação própria. Além de possuir um teste de Cliente que pode ser usado para simular um interação do usuário.
+
+### Visão geral da estrutura
+
+O Django usa a descoberta de teste integrada do módulo unittest, que descobrirá os testes no diretório de trabalho atual em qualquer arquivo nomeado com o teste padrão * .py, semelhante ao pytest. Você pode criar um módulo próprio, dentro de cada aplicação do projeto, para o código de teste e tenha arquivos separados para os models, views e forms.
+
+### Criando um teste
+
+Vamos montar um teste simples para um suposto model.
+Crie um arquivo "test_model.py" dentro do modulo de testes. Abra o arquivo e importe a classe de teste base:
+```
+from django.test import TestCase
+```
+Adicione a classe teste abaixo no final do arquivo. Ela demonstra como criar um caso de teste derivando de `TestCase`.
+
+```
+class YourTestClass(TestCase):
+    @classmethod
+    def setUpTestData(cls):
+        print("setUpTestData: Run once to set up non-modified data for all class methods.")
+        pass
+
+    def setUp(self):
+        print("setUp: Run once for every test method to setup clean data.")
+        pass
+
+    def test_false_is_false(self):
+        print("Method: test_false_is_false.")
+        self.assertFalse(False)
+
+    def test_false_is_true(self):
+        print("Method: test_false_is_true.")
+        self.assertTrue(False)
+
+    def test_one_plus_one_equals_two(self):
+        print("Method: test_one_plus_one_equals_two.")
+        self.assertEqual(1 + 1, 2)
+```
+
+
+
+
