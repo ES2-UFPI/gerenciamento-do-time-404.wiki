@@ -218,7 +218,13 @@ Papel | Nome | Github |
 |Desenvolvedor e Avaliador  | Felipe Barros  | @felipebarroscaminha |
 |Desenvolvedor e Avaliador  | Gabriel Araújo  | @gabriel-arauj |
 
+
 ## História Planejada
 Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Finalizada? |
 :---------: | :----: | :----------:  | :---------------------: | :-------------: | :-------: |
-4ª Iteração |[#-]() (repo here)  | -          | -                | [dev]()  |  <ul><li>- [x] </li></ul> 
+4ª Iteração |[#59](https://github.com/ES2-UFPI/404-portal/issues/59) (404-portal)  | 5         | 7 dias                | [gabriel-arauj](https://github.com/gabriel-arauj)  |  <ul><li>- [x] </li></ul> 
+4ª Iteração |[#58](https://github.com/ES2-UFPI/404-portal/issues/58) (404-portal)  | 5         | 7 dias                | [anapaulamendes](https://github.com/anapaulamendes)  |  <ul><li>- [x] </li></ul> 
+4ª Iteração |[#57](https://github.com/ES2-UFPI/404-portal/issues/57) (404-portal)  | 8         | 10 dias                | [felipebarroscaminha](https://github.com/felipebarroscaminha)  |  <ul><li>- [x] </li></ul> 
+4ª Iteração |[#56](https://github.com/ES2-UFPI/404-portal/issues/56) (404-portal)  | 8         | 10 dias                | [adailtonasp](https://github.com/adailtonasp)  |  <ul><li>- [x] </li></ul> 
+4ª Iteração |[#55](https://github.com/ES2-UFPI/404-portal/issues/55) (404-portal)  | 13         | 10 dias                | [felipebarroscaminha](https://github.com/felipebarroscaminha), [gabriel-arauj](https://github.com/gabriel-arauj)  |  <ul><li>- [x] </li></ul>
+4ª Iteração |[#54](https://github.com/ES2-UFPI/404-portal/issues/54) (404-portal)  | 5       | 3 dias                | [adailtonasp](https://github.com/adailtonasp)  |  <ul><li>- [x] </li></ul>
