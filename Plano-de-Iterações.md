@@ -204,7 +204,7 @@ Descrição           | Valor      |
 :-------------------: | :----------: |
 Número da iteração  | 4         |
 Data de início      | 04/06/2019 |
-Data de término      | 18/04/2019 |
+Data de término      | 18/06/2019 |
 Duração            | 15 dias    |
 Pontos planejados   | -         |
 
