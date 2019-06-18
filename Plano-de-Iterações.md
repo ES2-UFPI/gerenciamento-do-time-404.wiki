@@ -228,3 +228,11 @@ Iteração| Atividades  | Pontos | Estimativa de Duração |  Responsável  | Fi
 4ª Iteração |[#56](https://github.com/ES2-UFPI/404-portal/issues/56) (404-portal)  | 8         | 10 dias                | [adailtonasp](https://github.com/adailtonasp)  |  <ul><li>- [ ] </li></ul> 
 4ª Iteração |[#55](https://github.com/ES2-UFPI/404-portal/issues/55) (404-portal)  | 13         | 10 dias                | [felipebarroscaminha](https://github.com/felipebarroscaminha), [gabriel-arauj](https://github.com/gabriel-arauj)  |  <ul><li>- [x] </li></ul>
 4ª Iteração |[#54](https://github.com/ES2-UFPI/404-portal/issues/54) (404-portal)  | 5       | 3 dias                | [adailtonasp](https://github.com/adailtonasp)  |  <ul><li>- [ ] </li></ul>
+
+## Testes
+
+Os testes foram implementadas nas seguintes issues:
+
+ - Criar testes unitários para o portal  - [issue#58](https://github.com/ES2-UFPI/404-portal/issues/58)
+ - Inserir testes com TDD para a issue #55 (salas) - [issue#57](https://github.com/ES2-UFPI/404-portal/issues/57)
+ - Criar testes unitários para notícia - [issue#59](https://github.com/ES2-UFPI/404-portal/issues/59)
