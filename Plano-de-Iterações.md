@@ -236,3 +236,43 @@ Os testes foram implementadas nas seguintes issues:
  - Criar testes unitários para o portal  - [issue#58](https://github.com/ES2-UFPI/404-portal/issues/58)
  - Inserir testes com TDD para a issue #55 (salas) - [issue#57](https://github.com/ES2-UFPI/404-portal/issues/57)
  - Criar testes unitários para notícia - [issue#59](https://github.com/ES2-UFPI/404-portal/issues/59)
+
+## Sprint Review
+
+### O que foi planejado
+
+ - Completar a inserção da hierarquia de usuário
+ - Criar os testes unitários para o portal
+ - Inserir os testes TDD para "salas"
+ - Criar testes unitários para "noticias"
+ - Corrigir a visualização do mapa
+ - Inserir testes TDD para "mapas"
+
+### O que foi realizado
+
+ - Com exceção da visualização dos mapas e dos testes TDD para o mapa, todas as demais foram concluídas.
+
+## Sprint Restropective
+
+### Problemas
+
+ - O final do período acabou influenciando as atividades a serem desenvolvidas durante a iteração
+ - A inexperiência na utilização das ferramentas de desenvolvimento (javascript maps api, jquery) também afetou as atividades.
+ - Pouco contato do líder com o restante do grupo, o que atrapalhou a dinâmica da equipe.
+   
+ ### Ações
+ 
+ - Maior comunicação entre os integrantes, principalmente para tirar dúvidas sobre o desenvolvimento, requerer auxilio, sugestões etc.
+ - Organizar melhor as atividades que devem ser realizadas por cada integrante.
+
+## Retrospectiva final
+
+### lições aprendidas
+ - Os integrantes da equipe tiveram um maior contato com as ferramentas de desenvolvimento atuais
+
+### sugestão
+ - A realização dos testes poderia ter sido realizada um pouco antes
+ - A disciplina de engenharia de software I e II poderiam ter seus trabalhos relacionados
+ - A utilização do git foi confusa no inicio do desenvolvimento, um melhor treinamento poderia resolver o problema
+ 
+
